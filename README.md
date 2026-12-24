@@ -1,3 +1,3 @@
 
-wdw workshop sem fsd
+wdw workshop-fsd
 
