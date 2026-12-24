@@ -1,3 +1,3 @@
 
-wdw workshop-fsd
+ workshop-fsd
 
